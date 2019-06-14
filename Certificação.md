@@ -2,14 +2,14 @@ AWS - Certificações
 
 Roteiro atual
 
-Site
-https://aws.amazon.com/training/path-architecting/
+Site de certificações <br>
+https://aws.amazon.com/training/path-architecting/ <br>
 
-1 - AWS Certified Cloud Pratitioner
-https://aws.amazon.com/training/path-cloudpractitioner/
+1 - AWS Certified Cloud Pratitioner <br>
+https://aws.amazon.com/training/path-cloudpractitioner/ <br>
 
-2 - AWS Certified SysOps Administrator - Associate
-https://aws.amazon.com/training/path-operations/
+2 - AWS Certified SysOps Administrator - Associate <br>
+https://aws.amazon.com/training/path-operations/<br>
 
-3 - AWS Certified Solutions Architect - Associate
-https://aws.amazon.com/training/path-architecting/
+3 - AWS Certified Solutions Architect - Associate <br>
+https://aws.amazon.com/training/path-architecting/ <br>
