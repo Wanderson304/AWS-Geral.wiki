@@ -7,4 +7,5 @@ AWS - Formação.
 4 - Solutions Architect <br>
 
 Foco em administração de Dados.
+depois avançar para certificação.
 
