@@ -6,3 +6,5 @@ AWS - Formação.
 3 - Data Integration Specialist <br>
 4 - Solutions Architect <br>
 
+Foco em administração de Dados.
+
