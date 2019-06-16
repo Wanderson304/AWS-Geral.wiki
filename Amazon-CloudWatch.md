@@ -1,1 +1,3 @@
-Visibilidade completa dos seus aplicativos e recursos na nuvem
+Visibilidade completa dos seus aplicativos e recursos na nuvem. <br>
+
+O Amazon CloudWatch é um serviço de monitoramento e gerenciamento criado para desenvolvedores, operadores de sistema, Site Reliability Engineers (SREs - Engenheiros de confiabilidade de sites) e gerentes de TI. O CloudWatch fornece dados e insights práticos para monitorar aplicativos, compreender alterações de performance em todo o sistema e reagir a essas alterações, otimizar a utilização de recursos e obter uma visualização unificada da integridade operacional. O CloudWatch coleta dados de monitoramento e operações na forma de logs, métricas e eventos, oferecendo uma visualização unificada dos recursos, dos aplicativos e dos serviços da AWS executados na AWS e em servidores locais
