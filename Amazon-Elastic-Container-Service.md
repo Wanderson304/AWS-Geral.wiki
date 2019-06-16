@@ -1,0 +1,1 @@
+Execute aplicativos conteinerizados no ambiente de produção
