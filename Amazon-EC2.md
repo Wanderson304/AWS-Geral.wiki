@@ -1,0 +1,1 @@
+Capacidade computacional segura e redimensionável na nuvem. Lance aplicativos quando necessário, sem compromissos antecipados.
