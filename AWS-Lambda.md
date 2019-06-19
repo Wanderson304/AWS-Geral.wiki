@@ -1,0 +1,1 @@
+Traduzido do inglês-O AWS Lambda é uma plataforma de computação sem servidor e orientada a eventos fornecida pela Amazon como parte do Amazon Web Services.
