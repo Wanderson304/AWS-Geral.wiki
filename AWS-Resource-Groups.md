@@ -1,0 +1,1 @@
+É possível usar grupos de recursos para organizar seus recursos da AWS. Os grupos de recursos facilitam o gerenciamento e a automatização de tarefas em grandes números de recursos de uma vez. Este guia mostra como criar e gerenciar grupos de recursos no AWS Resource Groups.
