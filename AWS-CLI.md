@@ -1,0 +1,1 @@
+Ferramenta de Linha de comando para gerenciamento de serviço da AWS.
