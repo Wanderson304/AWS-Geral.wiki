@@ -48,3 +48,11 @@ Para Linux<br>
 [Iniciar uma instância de banco de dados usando a AWS CLI, chame o comando start-db-instance com os seguintes parâmetros:](https://docs.aws.amazon.com/pt_br/AmazonRDS/latest/UserGuide/USER_StartInstance.html)<br>
 
 start-db-instance --db-instance-identifier [mydbinstance]
+
+Para Linux<br>
+[Excluir uma instância de banco de dados usando a AWS CLI, chame o comando delete-db-instance com as seguintes opções:](https://docs.aws.amazon.com/pt_br/AmazonRDS/latest/UserGuide/USER_DeleteInstance.html)<br>
+
+aws rds delete-db-instance \
+    --db-instance-identifier [mydbinstance]  \
+    --final-db-snapshot-identifier [mydbinstancefinalsnapshot] \
+    --delete-automated-backups 
