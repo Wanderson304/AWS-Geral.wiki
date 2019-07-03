@@ -56,3 +56,18 @@ aws rds delete-db-instance \
     --db-instance-identifier [mydbinstance]  \
     --final-db-snapshot-identifier [mydbinstancefinalsnapshot] \
     --delete-automated-backups 
+
+Para Linux<br>
+[Usando tags. É possível adicionar, listar ou remover tags para uma instância de banco de dados usando a API Amazon RDS.](https://docs.aws.amazon.com/pt_br/AmazonRDS/latest/UserGuide/USER_Tagging.html
+)
+ 
+Para adicionar uma ou mais tags a um recurso do Amazon RDS, use o comando [add-tags-to-resource](https://docs.aws.amazon.com/pt_br/AmazonRDS/latest/UserGuide/USER_Tagging.html) da AWS CLI.<br>
+Para listar as tags em um recurso do Amazon RDS, use o comando [list-tags-for-resource](https://docs.aws.amazon.com/pt_br/AmazonRDS/latest/UserGuide/USER_Tagging.html) da AWS CLI.<br>
+Para remover uma ou mais tags de um recurso do Amazon RDS, use o comando [remove-tags-from-resource](https://docs.aws.amazon.com/pt_br/AmazonRDS/latest/UserGuide/USER_Tagging.html) da AWS CLI.<br>
+
+Para Linux<br>
+[criar uma réplica de leitura de uma instância de banco de dados de origem do MySQL, MariaDB, Oracle ou PostgreSQL, use o comando create-db-instance-read-replica da AWS CLI.](https://docs.aws.amazon.com/pt_br/AmazonRDS/latest/UserGuide/USER_ReadRepl.html)<br>
+
+aws rds create-db-instance-read-replica \
+    --db-instance-identifier [myreadreplica] \
+    --source-db-instance-identifier [mydbinstance]
