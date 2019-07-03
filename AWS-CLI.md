@@ -3,12 +3,13 @@
 **Comandos AWS CLI para AWS RDS**<br>
   
       Os comandos abaixo devem ser executados dentro do console AWS CLI. 
-      É necessário está conectado ao grupo de recursos do AWS RDS com acesso master (Administrador).
+      É necessário está conectado ao grupo de recursos do AWS RDS com acesso master.
       Para comandos com mais de uma linhas use o \, para pular uma linha.
 
       Observações:
 
-      Os parâmetros dentro de colchetes [Exemplo] devem ser substituídos pelos parâmetros de sua instância. 
+      Os parâmetros dentro de colchetes [Exemplo] devem ser substituídos pelos<br>
+      parâmetros de sua instância. 
 
       Exemplo: comando linha1 \
                       --Linha3 \
