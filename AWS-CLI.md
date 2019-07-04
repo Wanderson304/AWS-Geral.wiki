@@ -77,3 +77,10 @@ Para Linux<br>
 aws rds create-db-instance-read-replica \
     --db-instance-identifier [myreadreplica] \
     --source-db-instance-identifier [mydbinstance]
+
+Para Linux<br>
+[criar uma réplica de leitura de uma instância de banco de dados de origem do MySQL, MariaDB, Oracle ou PostgreSQL, use o comando create-db-instance-read-replica da AWS CLI](https://docs.aws.amazon.com/pt_br/AmazonRDS/latest/UserGuide/USER_ReadRepl.html)
+
+aws rds create-db-instance-read-replica \
+    --db-instance-identifier [myreadreplica] \
+    --source-db-instance-identifier [mydbinstance]
