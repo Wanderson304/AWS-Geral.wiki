@@ -84,3 +84,60 @@ Para Linux<br>
 aws rds create-db-instance-read-replica \
     --db-instance-identifier [myreadreplica] \
     --source-db-instance-identifier [mydbinstance]
+
+
+Para Linux<br>
+[criar uma réplica de leitura criptografada em uma região da AWS diferente da região da instância de banco de dados de origem, você pode usar o comando create-db-instance-read-replica da AWS CLI da região da AWS de destino. O código a seguir cria uma réplica de leitura na região us-west-2.](https://docs.aws.amazon.com/pt_br/AmazonRDS/latest/UserGuide/USER_ReadRepl.html)<br>
+
+aws rds create-db-instance-read-replica \
+    --db-instance-identifier [DBInstanceIdentifier] \
+    --region [us-west-2] \
+    --source-db-instance-identifier [arn:aws:rds:us-east-1:123456789012:db:my-mysql-instance]
+
+
+Exemplo Criar uma réplica de leitura entre regiões fora de uma VPC<br>
+
+[O exemplo a seguir cria uma réplica de leitura em us-west-2 a partir de uma instância de banco de dados de origem em us-east-1. A réplica de leitura for criada fora de uma VPC:](https://docs.aws.amazon.com/pt_br/AmazonRDS/latest/UserGuide/USER_ReadRepl.html)<br>
+
+aws rds create-db-instance-read-replica \
+    --db-instance-identifier [SimCoProd01Replica01] \
+    --region [us-west-2] <br>
+    --source-db-instance-identifier [arn:aws:rds:us-east-1:123456789012:db:SimcoProd01]
+
+Exemplo Criação de réplicas de leitura entre regiões em uma VPC<br>
+
+[O exemplo cria uma réplica de leitura em us-west-2 a partir de uma instância de banco de dados de origem em us-east-1. A réplica de leitura é criada na VPC associada ao grupo especificado de sub-rede de banco de dados:](https://docs.aws.amazon.com/pt_br/AmazonRDS/latest/UserGuide/USER_ReadRepl.html) 
+
+aws rds create-db-instance-read-replica \
+    --db-instance-identifier [SimCoProd01Replica01] \
+    --region us-west-2 <br>
+    --db-subnet-group-name [my-us-west-2-subnet] <br>
+    --source-db-instance-identifier [arn:aws:rds:us-east-1:123456789012:db:SimcoProd01] 
+
+Para Linux<br>
+[Criar um grupo de opções, use o comando create-option-group da AWS CLI com os seguintes parâmetros obrigatórios.](https://docs.aws.amazon.com/pt_br/AmazonRDS/latest/UserGuide/USER_WorkingWithOptionGroups.html) 
+     
+     --option-group-name
+     --engine-name
+     --major-engine-version
+     --option-group-description
+
+Exemplo<br> 
+O exemplo a seguir cria um grupo de opções denominado testoptiongroup, que está associado ao mecanismo de banco de dados Oracle Enterprise Edition. A descrição está entre aspas.<br>
+
+aws rds create-option-group \
+    --option-group-name [testoptiongroup] \
+    --engine-name [oracle-ee] \
+    --major-engine-version [12.1] \
+    --option-group-description ["Test option group"] 
+
+Para Linux<br>
+[Copiar um grupo de opções, use o comando copy-option-group da AWS CLI. Inclua os seguintes parâmetros necessários:](https://docs.aws.amazon.com/pt_br/AmazonRDS/latest/UserGuide/USER_WorkingWithOptionGroups.html) 
+
+Exemplo<br> 
+O exemplo a seguir cria um grupo de opções denominado new-local-option-group, que é uma cópia local do grupo de opções my-remote-option-group<br>
+
+aws rds copy-option-group \
+    --source-option-group-identifier arn:aws:rds:us-west-2:123456789012:og:my-remote-option-group \
+    --target-option-group-identifier new-local-option-group \
+    --target-option-group-description "Option group 2"
