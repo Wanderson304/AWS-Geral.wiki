@@ -1,5 +1,6 @@
 **Ferramenta de Linha de comando para gerenciamento de serviço da AWS.**
 
+
 **Comandos AWS CLI para AWS RDS**<br>
   
       Os comandos abaixo devem ser executados dentro do console AWS CLI. 
@@ -14,6 +15,10 @@
       Exemplo: comando linha1 \
                       --Linha3 \
                       --linha3
+
+Site interessantes
+
+[Gerenciando serviços amazon com Shell](http://www.matera.com/blog/post/gerenciando-seus-servicos-aws-via-shell-script)<br>
 
 Para Linux<br>
  [Criar uma instância de banco de dados MySQL usando a AWS CLI](https://docs.aws.amazon.com/pt_br/AmazonRDS/latest/UserGuide/USER_CreateInstance.html)<br>
