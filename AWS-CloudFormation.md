@@ -1,1 +1,0 @@
-Biblioteca de linha de comandos !
