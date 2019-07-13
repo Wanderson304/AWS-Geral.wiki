@@ -1,0 +1,2 @@
+
+O Amazon Elasticsearch Service é um serviço totalmente gerenciado que facilita a operação, a implantação e a segurança do Elasticsearch em escala sem um período de inatividade. O serviço oferece APIs de código aberto do Elasticsearch, Kibana gerenciado e integrações com o Logstash e outros serviços da AWS, permitindo que você consuma dados de forma segura de qualquer fonte e pesquise, analise e visualize esses dados em tempo real.
