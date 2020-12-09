@@ -7,6 +7,7 @@ Capacidade computacional segura e redimensionável na nuvem. Lance aplicativos q
 
 **Outros**
 
+[EC2 básico](https://www.youtube.com/watch?v=BRjOONFD9A0&list=PLMpVQWIR2lKesl8rRdVg4qbQcP64xGI2z&index=6) <br>
 [EP 08 - AWS EC2 - Como criar, gerenciar e otimizar máquinas virtuais na Amazon usando AWS EC2](https://www.youtube.com/watch?v=APQtle-PkHE) <br>
 [Como criar um servidor VPS gratuito (AWS - EC2 Instance)](https://www.youtube.com/watch?v=z0gbInwbf8c) <br>
 [Aula Pratica AWS Systems Manager - Executando comandos Remotos nos servidores EC2](https://www.youtube.com/watch?v=VBkY5wE40IE) <br>
