@@ -1,7 +1,13 @@
 **Amazon Route 53**
 
-
 [Documentação](https://aws.amazon.com/pt/route53/features/) <br>
+
+[COMO REGISTRAR UM DOMÍNIO NO ROUTE 53 DA AWS](https://www.youtube.com/watch?v=hY4bm4eEUsY) <br>
+[Apontando Dominio e Host Para Amazon](https://www.youtube.com/watch?v=BAfHkA-XoeU) <br>
+[Curso AWS - configuación DNS con Route 53](https://www.youtube.com/watch?v=cBPdYWga1Vg) <br>
+[configuación DNS con Route 53](https://www.youtube.com/watch?v=cBPdYWga1Vg)  <br>
+[AWS Route53 | What is DNS | Create your own free private hosted domain using AWS Route 53](https://www.youtube.com/watch?v=w0FWGdVmjAk) <br>
+[Host your website in AWS using Route 53 Public DNS with EC2 Servers or S3 Static Webhosting](https://www.youtube.com/watch?v=RY6hWgo5xx0) <br>
 
 **Outros**
 
