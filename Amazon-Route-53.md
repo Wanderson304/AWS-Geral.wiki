@@ -4,7 +4,7 @@
 
 [Criar domínio gratis - DNS: Domine os serviços na nuvem](https://www.alura.com.br/conteudo/dns-como-servico-na-nuvem) - Prioridade <br>
 [COMO REGISTRAR UM DOMÍNIO NO ROUTE 53 DA AWS](https://www.youtube.com/watch?v=hY4bm4eEUsY) - OK<br>
-[Apontando Dominio e Host Para Amazon](https://www.youtube.com/watch?v=BAfHkA-XoeU) <br>
+[Apontando Dominio e Host Para Amazon](https://www.youtube.com/watch?v=BAfHkA-XoeU) - OK<br>
 [Como HOSPEDAR UM SITE NO S3 [ AWS #03 ] Passo a passo - Hospedando um site estático no S3 da AMAZON](https://www.youtube.com/watch?v=x3IFUJWUKbw) <br>
 [Curso AWS - configuación DNS con Route 53](https://www.youtube.com/watch?v=cBPdYWga1Vg) <br>
 [configuación DNS con Route 53](https://www.youtube.com/watch?v=cBPdYWga1Vg)  <br>
