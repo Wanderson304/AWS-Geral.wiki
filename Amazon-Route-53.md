@@ -9,6 +9,7 @@
 [Curso AWS - configuación DNS con Route 53](https://www.youtube.com/watch?v=cBPdYWga1Vg) - OK <br>
 [AWS Route53 | What is DNS | Create your own free private hosted domain using AWS Route 53](https://www.youtube.com/watch?v=w0FWGdVmjAk) <br>
 [Host your website in AWS using Route 53 Public DNS with EC2 Servers or S3 Static Webhosting](https://www.youtube.com/watch?v=RY6hWgo5xx0) <br>
+[Site na AWS sem servidor com S3+Route53+CloudFront+Certificate Manager |DESCOMPLICANDO CLOUD #023](https://www.youtube.com/watch?v=Bl40DjeJ0gc) <br>
 
 **Outros**
 
