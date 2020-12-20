@@ -2,6 +2,6 @@
 
 [Documentação Cloud​Formation](https://sa-east-1.console.aws.amazon.com/cloudformation/home?region=sa-east-1#) <br>
 
-**Outros**
+**Vídeos diversos**
 
-[NFRAESTRUTURA POR CÓDIGO COM AWS CLOUDFORMATION](https://www.youtube.com/watch?v=xskvh5j_E50) <br>
+[AWS Virtual Workshop](https://www.youtube.com/watch?v=-9t6dkdAfL4&list=PL5bUlblGfe0JleuqsdN7w6NALVq8uiH7H) <br>
