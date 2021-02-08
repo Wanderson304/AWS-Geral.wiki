@@ -13,7 +13,7 @@ Capacidade computacional segura e redimensionável na nuvem. Lance aplicativos q
 [Como criar um servidor VPS gratuito (AWS - EC2 Instance)](https://www.youtube.com/watch?v=z0gbInwbf8c) <br>
 [Aula Pratica AWS Systems Manager - Executando comandos Remotos nos servidores EC2](https://www.youtube.com/watch?v=VBkY5wE40IE) <br>
 [Automação de E_mail](https://www.youtube.com/watch?v=6WH9fTQ82mo) <br>
-[How to create an Amazon AWS Linux EC2 Instance | For The Beginne](https://www.youtube.com/watch?v=tu6OykN9fh8) <br>
+[How to create an Amazon AWS Linux EC2 Instance | For The Beginne](https://www.youtube.com/watch?v=tu6OykN9fh8) - OK <br>
 [Amazon EC2 Masterclass](https://www.youtube.com/watch?v=jLVPqoV4YjU) <br>
 
 **Tutorias de desligamento**
