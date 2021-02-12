@@ -7,7 +7,7 @@ Capacidade computacional segura e redimensionável na nuvem. Lance aplicativos q
 
 **Outros**
 
-[EC2 básico](https://www.youtube.com/watch?v=BRjOONFD9A0&list=PLMpVQWIR2lKesl8rRdVg4qbQcP64xGI2z&index=6) - ...<br>
+[EC2 básico](https://www.youtube.com/watch?v=BRjOONFD9A0&list=PLMpVQWIR2lKesl8rRdVg4qbQcP64xGI2z&index=6) - 10:00<br>
 [C2 avançado - ELB](https://www.youtube.com/watch?v=KtaUy2w9TOA&list=PLMpVQWIR2lKesl8rRdVg4qbQcP64xGI2z&index=8) <br>
 [EP 08 - AWS EC2 - Como criar, gerenciar e otimizar máquinas virtuais na Amazon usando AWS EC2](https://www.youtube.com/watch?v=APQtle-PkHE) <br>
 [What is EC2 Userdata | Public-Private IP | AMI | Placement Groups | Install Nginx/Apache EC2](https://www.youtube.com/watch?v=s3G4p0CLG20) <br>
