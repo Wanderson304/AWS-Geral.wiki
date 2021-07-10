@@ -8,4 +8,6 @@
 [Site na AWS sem servidor com S3+Route53+CloudFront+Certificate Manager |DESCOMPLICANDO CLOUD](https://www.youtube.com/watch?v=Bl40DjeJ0gc) <br>
 [Publicando uma aplicação web estática utilizando Route 53, S3 e CloudFront](https://www.youtube.com/watch?v=LIsoV2QS6Ns) <br>
 
+[Amazon AWS - Aprendendo S3, CloudFront e SnowBall - 2021](https://www.udemy.com/course/masterclass-aws-aprendendo-s3-cloudfront-e-snowball/) <br>
+
 **Outros**
