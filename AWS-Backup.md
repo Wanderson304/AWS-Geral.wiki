@@ -11,3 +11,5 @@
 
 
 **Outros**
+
+[Siclo de vida de Snapshot/Volumes](https://www.udemy.com/course/aws-certified-solutions-architect-associate-u/learn/lecture/12472904?start=945#overview) <br>
