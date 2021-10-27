@@ -12,6 +12,7 @@
 [Site na AWS sem servidor com S3+Route53+CloudFront+Certificate Manager |DESCOMPLICANDO CLOUD #023](https://www.youtube.com/watch?v=Bl40DjeJ0gc) <br>
 [AWS Route53 | What is DNS | Create your own free private hosted domain using AWS Route 53](https://www.youtube.com/watch?v=w0FWGdVmjAk) <br>
 [DNS/HTTP/FTP na AWS](https://www.youtube.com/watch?v=qkYk3eQ3lzs&list=PLDgemkIT111A1CYFphKlO45O9ElrHVZ8p) <br>
+[Live - Gerenciando servidores DNS](https://www.youtube.com/watch?v=CtW79Qcfoz4) <br>
 
 **Outros**
 
