@@ -37,7 +37,10 @@ https://www.ibm.com/support/knowledgecenter/pt-br/SS4GCC_6.1.0/com.ibm.urelease.
 
 https://www.youtube.com/watch?v=8gfSS-ZIulQ
 
-https://www.lazarete.com.br/posts/start-e-stop-de-inst%C3%A2ncia-ec2-aws-autom%C3%A1tico-utilizando-os-servi%C3%A7os-lambda-e-cloudwatch/ (Bom) 
+https://www.lazarete.com.br/posts/start-e-stop-de-inst%C3%A2ncia-ec2-aws-autom%C3%A1tico-utilizando-os-servi%C3%A7os-lambda-e-cloudwatch/ (Bom)
+
+[AWS Instance Scheduler (Start/Stop EC2 & RDS instances automatically) - Full Real-time Demo.](https://www.youtube.com/watch?v=6d9gBn2Xv8s) - [[TOP]]<br> 
+[How to Automatically Stop/Start EC2 instances using AWS Lambda| Cloudwatch Events Scheduler](https://www.youtube.com/watch?v=instSVC6gk0) - [[TOP]] <br> 
 
 **Comandos do Dia a Dia**
 
