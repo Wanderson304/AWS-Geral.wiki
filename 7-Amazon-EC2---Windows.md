@@ -19,6 +19,9 @@ Capacidade computacional segura e redimensionável na nuvem. Lance aplicativos q
 
 **Tutorias de desligamento**
 
+[Ligando e Desligando Instancias EC2 com Python | Robert Silva](https://www.youtube.com/watch?v=JDBOonyPSkQ) <br>
+[Como ligar e desligar instâncias EC2 na AWS Usando Lambda e Eventbridge](https://www.youtube.com/watch?v=9ac8bCPHPlQ) <br>
+
 https://aws.amazon.com/pt/blogs/apn-latam/automatizando-o-startstop-das-suas-instancias-ec2/
 
 https://docs.aws.amazon.com/pt_br/lambda/latest/dg/services-cloudwatchevents-expressions.html
