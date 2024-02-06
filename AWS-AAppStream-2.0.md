@@ -32,7 +32,11 @@ _AD FS Windows Server_
 
 [Doc AppStream 2.0 + AD FS Windows Server](https://aws.amazon.com/pt/blogs/compute/enabling-identity-federation-with-ad-fs-3-0-and-amazon-appstream-2-0/) <br>
 
+**?Troubleshooting SAML 2.0**
+
+[Doc Troubleshooting SAML 2.0 federation with AWS](https://docs.aws.amazon.com/IAM/latest/UserGuide/troubleshoot_saml.html) <br>
+[Erros comuns](https://docs.aws.amazon.com/appstream2/latest/APIReference/CommonErrors.html) <br>
+
 **Outros**
 
 [Orientação para usuários do AppStream 2.0](https://docs.aws.amazon.com/pt_br/appstream2/latest/developerguide/user-guidance.html) <br>
-[Erros comuns](https://docs.aws.amazon.com/appstream2/latest/APIReference/CommonErrors.html) <br>
