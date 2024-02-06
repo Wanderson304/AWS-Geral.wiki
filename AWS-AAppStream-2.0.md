@@ -11,7 +11,6 @@
 [Introduction to AWS Appstream 2.0](https://www.youtube.com/watch?v=kftenN7581g) <br>
 [Learn Amazon AppStream | Amazon AppStream Full Tutorial | Amazon AppStream Full | What is AppStream?](https://www.youtube.com/watch?v=DBqUs1fEQt8) <br>
 [Amazon AppStream 2.0 - Advanced](https://www.udemy.com/course/amazon-appstream-20-advanced/) <br>
-[]() <br>
 
 **SSO**
 
