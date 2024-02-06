@@ -35,3 +35,4 @@ _AD FS Windows Server_
 **Outros**
 
 [Orientação para usuários do AppStream 2.0](https://docs.aws.amazon.com/pt_br/appstream2/latest/developerguide/user-guidance.html) <br>
+[Erros comuns](https://docs.aws.amazon.com/appstream2/latest/APIReference/CommonErrors.html) <br>
