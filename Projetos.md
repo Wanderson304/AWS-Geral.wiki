@@ -4,3 +4,4 @@
 [AWS Direto ao Ponto - Construindo sua VPC com maestria na AWS](https://www.youtube.com/watch?v=W2CCq6qAhHc) - [[Show]] - OK <br>
 [MultiCloud Night - Projeto Prático com AWS](https://www.youtube.com/watch?v=4RKq2MINxq8) - OK <br>
 [Aula Prática: Criando Ambiente na nuvem da AWS](https://www.youtube.com/watch?v=CHdZ8XcmTms) - OK <br>
+[Como iniciar um projeto prático de Cloud AWS](https://www.youtube.com/watch?v=1_SZX0Zc220) - ... <br>
