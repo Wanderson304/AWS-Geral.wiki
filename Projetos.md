@@ -6,3 +6,4 @@
 [Aula Prática: Criando Ambiente na nuvem da AWS](https://www.youtube.com/watch?v=CHdZ8XcmTms) - OK <br>
 [Como iniciar um projeto prático de Cloud AWS](https://www.youtube.com/watch?v=1_SZX0Zc220) - OK <br>
 [Configurações Avançadas do AWS S3](https://www.youtube.com/watch?v=XAUN7deobio) - 20:00 <br>
+[AWS Batch em Ação](https://www.youtube.com/live/eMt2VzZbcg0) <br>
