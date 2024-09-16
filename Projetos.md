@@ -11,3 +11,6 @@
 [AWS RDS: Descomplicando a Gestão de Bancos de Dados na Nuvem](https://www.youtube.com/watch?v=FkmI3kMLjTc) <br>
 [Hands-on: Como acessar seu banco na AWS sem expor a segurança da sua aplicação](https://www.youtube.com/watch?v=ZnbsHaY--oo) <br>
 [AWS Batch em Ação](https://www.youtube.com/live/eMt2VzZbcg0) <br>
+
+[Mastering AWS : Complete Course with Real-Time Tasks in 15 Hours | PART - 1](https://www.youtube.com/watch?v=ThKukf8i35U) <br>
+[Mastering AWS: Aws Full Course in 15 Hours | Part 2](https://www.youtube.com/watch?v=meLHByVrbOw) <br>
