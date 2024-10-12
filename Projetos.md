@@ -7,7 +7,7 @@
 [Como iniciar um projeto prático de Cloud AWS](https://www.youtube.com/watch?v=1_SZX0Zc220) - OK <br>
 [Configurações Avançadas do AWS S3](https://www.youtube.com/watch?v=XAUN7deobio) - OK <br>
 
-[AWS RDS Aurora criando Banco de Dados MySQL | Curso Prático Amazon Web Services](https://www.youtube.com/watch?v=QIYJ3bFnmIQ) <br>
+[AWS RDS Aurora criando Banco de Dados MySQL | Curso Prático Amazon Web Services](https://www.youtube.com/watch?v=QIYJ3bFnmIQ) - ... <br>
 [AWS RDS: Descomplicando a Gestão de Bancos de Dados na Nuvem](https://www.youtube.com/watch?v=FkmI3kMLjTc) <br>
 [Hands-on: Como acessar seu banco na AWS sem expor a segurança da sua aplicação](https://www.youtube.com/watch?v=ZnbsHaY--oo) <br>
 [AWS Batch em Ação](https://www.youtube.com/live/eMt2VzZbcg0) <br>
