@@ -5,6 +5,7 @@
 **Outros**
 
 [Class 4 - AWS CLI, IAM, S3, RDS and Infra as Code](https://www.youtube.com/watch?v=zBZBmoqfZy4&list=PL2nGUg1uW2yYWuDFmddbmiaATIJz2Cnnk&index=1) <br>
+[Arquitetura de Soluções e Sistemas na Nuvem](https://hotmart.com/pt-br/club/mundodacloud/products/1030225) <br>
 
 **Vídeos diversos**
 
