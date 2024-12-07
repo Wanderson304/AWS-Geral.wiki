@@ -16,3 +16,5 @@
 [Como começar com Amazon ECS](https://www.youtube.com/watch?v=M9bOOy9HVGQ&t=1s) <br>
 [AWS Elastic Container Service | Implantando uma aplicação com AWS ECS](https://www.youtube.com/watch?v=-j_iOlwo-KA) <br>
 [Containers na Nuvem Sem Kubernetes: Como Usar ECS e Fargate | ECS na Prática](https://www.youtube.com/watch?v=y8WG4sEIhMQ) <br>
+
+[AWS ECS Fargate com Terraform: Curso Prático e Completo](https://www.udemy.com/course/aws-ecs-fargate-com-terraform/?srsltid=AfmBOoo0z86dUEQkVURa_5LUWV1LcGU0-VcXvI3SFfAQNngPKlKPT4Ov&couponCode=ACCAGE0923) <br>
