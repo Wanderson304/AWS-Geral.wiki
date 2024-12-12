@@ -5,6 +5,7 @@
 
 [Motivos pelo qual você deve usar AWS ECS](https://www.youtube.com/watch?v=-8hqNRbn9Sc) <br>
 [Como começar com Amazon ECS](https://www.youtube.com/watch?v=M9bOOy9HVGQ) <br>
+[Realizando seu primeiro deploy para o ECS da AWS](https://www.youtube.com/watch?v=x0bfNHo88Cg) <br>
 
 [AWS DevOps CI/CD Usando CodeBuild CodePipeline ECR e ECS Fargate - Parte 1/2](https://www.youtube.com/watch?v=pWQFqGItJbY&t=50s) <br>
 [AWS DevOps CI/CD Usando CodeBuild CodePipeline ECR e ECS Fargate - Parte 2/2](https://www.youtube.com/watch?v=vASKKO5yIsQ) <br>
