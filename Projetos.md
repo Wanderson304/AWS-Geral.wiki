@@ -14,3 +14,10 @@
 
 [Mastering AWS : Complete Course with Real-Time Tasks in 15 Hours | PART - 1](https://www.youtube.com/watch?v=ThKukf8i35U) <br>
 [Mastering AWS: Aws Full Course in 15 Hours | Part 2](https://www.youtube.com/watch?v=meLHByVrbOw) <br>
+
+[AULA 01: Configuração do Ambiente na nuvem + Oportunidade em trabalhar com AWS](https://www.youtube.com/watch?v=7HQfzdGch4g) <br>
+[AULA 02: Migrando nossa app para a AWS e realizando deploy](https://www.youtube.com/watch?v=D2gH4vdRhKM&t=9s) <br>
+[AULA 03: Colocando nossa app em Alta Disponibilidade](https://www.youtube.com/watch?v=QBJJo5pocDs) <br>
+[AULA 04: Escalabilidade na AWS + próximo passo para se preparar para as melhores oportunidades de TI](https://www.youtube.com/watch?v=HVRF_PrAClI) <br>
+
+
