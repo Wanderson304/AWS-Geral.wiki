@@ -1,6 +1,10 @@
 **Ferramenta de Linha de comando para gerenciamento de serviço da AWS.**
 
-[Home CLI](https://github.com/Wanderson304/AWS-CLI/wiki) <br>
+[Doc geral](https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-welcome.html) <br>
+[Doc Guia de Referência](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/index.html) <br>
+
+[Configurando o AWS CLI no Linux](https://www.youtube.com/watch?v=0x1sDeGPTwI) <br>
+[Configurando o AWS CLI no Windows 10](https://www.youtube.com/watch?v=LJBvf1WYTWI) <br>
 
 **Comandos AWS CLI para AWS RDS**<br>
   
